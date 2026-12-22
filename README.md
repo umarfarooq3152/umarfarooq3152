@@ -2,12 +2,12 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1200&color=C4B5FD&center=true&vCenter=true&width=520&lines=CGPA+3.84+%C2%B7+Top-Ranked+CS+%40+PUCIT;Hackathon+Winner+%C2%B7+ACM+UET+%7C+UTS+6.0;Production+AI+platforms+that+actually+ship+%F0%9F%9A%80;Teaching+Assistant+to+50%2B+students;Amal+Fellow+%C2%B7+Stanford-supported)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1200&color=C4B5FD&center=true&vCenter=true&width=520&lines=Forward+Deployed+AI+Engineer+%40+Ape+IT+Solutions;CGPA+3.86+%C2%B7+Top-Ranked+CS+%40+PUCIT;Hackathon+Winner+%C2%B7+ACM+UET+%7C+UTS+6.0;Production+AI+platforms+that+actually+ship+%F0%9F%9A%80;Teaching+Assistant+to+50%2B+students;Amal+Fellow+%C2%B7+Stanford-supported)](https://git.io/typing-svg)
 
 <br/>
 
 <a href="mailto:umarfarooq3152@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d0617?style=for-the-badge&logo=gmail&logoColor=EA4335"/></a>
-<a href="https://modernist-ai.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0d0617?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://umar.xyle.solutions"><img src="https://img.shields.io/badge/Portfolio-0d0617?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://github.com/umarfarooq3152"><img src="https://img.shields.io/badge/GitHub-0d0617?style=for-the-badge&logo=github&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/Lahore%2C%20PK-0d0617?style=for-the-badge&logo=googlemaps&logoColor=c4b5fd"/>
 <img src="https://komarev.com/ghpvc/?username=umarfarooq3152&color=7c3aed&style=for-the-badge&label=VIEWS"/>
@@ -22,8 +22,8 @@
 
 ```python
 class UmarFarooq:
-    education  = "PUCIT — CGPA 3.84 / 4.0 (Top Ranked)"
-    role       = "SWE @ Vision Plus Technologies"
+    education  = "PUCIT — CGPA 3.86 / 4.0 (Top Ranked)"
+    role       = "Forward Deployed AI Engineer @ Ape IT Solutions"
     ta         = "Teaching Assistant · 50+ students"
     stack      = ["TypeScript", "Python", "Kotlin", "C#"]
     builds     = ["AI platforms", "microservices",
@@ -31,7 +31,7 @@ class UmarFarooq:
     awards     = ["🏆 Hackathon Winner — ACM UET / UTS 6.0",
                   "💻 PM National Laptop Award",
                   "🎓 Board Topper — Gujranwala Board"]
-    live       = "modernist-ai.vercel.app"
+    live       = "umar.xyle.solutions"
 ```
 
 <br clear="right"/>
@@ -45,7 +45,7 @@ class UmarFarooq:
 | | |
 |:---:|:---:|
 | 🏆 **Winner** — Web Hackathon UTS 6.0, ACM UET | 🥈 **Runner-Up** — UI/UX & AI Web Hackathon |
-| 🎓 **CGPA 3.84 / 4.0** — PUCIT (Top Ranked) | 🏅 **Board Topper** — Gujranwala Board (ICS) |
+| 🎓 **CGPA 3.86 / 4.0** — PUCIT (Top Ranked) | 🏅 **Board Topper** — Gujranwala Board (ICS) |
 | 💻 **PM National Laptop Award** | 🌍 **Amal Fellow** — Stanford-supported |
 | 👨‍🏫 **Teaching Assistant** — 50+ students, 3 courses | 🚀 **Campus Lead** — CCRIPT Labs PUCIT |
 
