@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1200&color=C4B5FD&center=true&vCenter=true&width=520&lines=Forward+Deployed+AI+Engineer+%40+Ape+IT+Solutions;CGPA+3.86+%C2%B7+Top-Ranked+CS+%40+PUCIT;Hackathon+Winner+%C2%B7+ACM+UET+%7C+UTS+6.0;Production+AI+platforms+that+actually+ship+%F0%9F%9A%80;Teaching+Assistant+to+50%2B+students;Amal+Fellow+%C2%B7+Stanford-supported)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1200&color=C4B5FD&center=true&vCenter=true&width=520&lines=Forward+Deployed+AI+Engineer+%40+Ape+IT+Solutions;CGPA+3.86+%C2%B7+Top-Ranked+CS+%40+PUCIT;Hackathon+Winner+%C2%B7+ACM+UET+%7C+UTS+6.0;Production+AI+platforms+that+actually+ship+%F0%9F%9A%80;Teaching+Assistant+to+120%2B+students;Amal+Fellow+%C2%B7+Stanford-supported)](https://git.io/typing-svg)
 
 <br/>
 
@@ -24,7 +24,7 @@
 class UmarFarooq:
     education  = "PUCIT — CGPA 3.86 / 4.0 (Top Ranked)"
     role       = "Forward Deployed AI Engineer @ Ape IT Solutions"
-    ta         = "Teaching Assistant · 50+ students"
+    ta         = "Teaching Assistant · 120+ students"
     stack      = ["TypeScript", "Python", "Kotlin", "C#"]
     builds     = ["AI platforms", "microservices",
                   "Android", "data/ML systems"]
@@ -47,7 +47,7 @@ class UmarFarooq:
 | 🏆 **Winner** — Web Hackathon UTS 6.0, ACM UET | 🥈 **Runner-Up** — UI/UX & AI Web Hackathon |
 | 🎓 **CGPA 3.86 / 4.0** — PUCIT (Top Ranked) | 🏅 **Board Topper** — Gujranwala Board (ICS) |
 | 💻 **PM National Laptop Award** | 🌍 **Amal Fellow** — Stanford-supported |
-| 👨‍🏫 **Teaching Assistant** — 50+ students, 3 courses | 🚀 **Campus Lead** — CCRIPT Labs PUCIT |
+| 👨‍🏫 **Teaching Assistant** — 120+ students, 3 courses | 🚀 **Campus Lead** — CCRIPT Labs PUCIT |
 
 </div>
 
