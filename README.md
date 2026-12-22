@@ -16,6 +16,15 @@
 
 ---
 
+<div align="center">
+
+### 🌟 Qimam Fellow — selected from 13,000+ applicants (0.4% acceptance)
+**12-day leadership residency · Karachi · Aug 2026**
+
+</div>
+
+---
+
 <br/>
 
 <img align="right" width="360" src="https://github-readme-stats.vercel.app/api?username=umarfarooq3152&show_icons=true&hide_border=true&bg_color=0d0617&title_color=c4b5fd&icon_color=10b981&text_color=c9d1d9&include_all_commits=true&count_private=true&rank_icon=github&card_width=360"/>
