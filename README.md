@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1200&color=C4B5FD&center=true&vCenter=true&width=520&lines=Forward+Deployed+AI+Engineer+%40+Ape+IT+Solutions;CGPA+3.86+%C2%B7+Top-Ranked+CS+%40+PUCIT;Hackathon+Winner+%C2%B7+ACM+UET+%7C+UTS+6.0;Production+AI+platforms+that+actually+ship+%F0%9F%9A%80;Teaching+Assistant+to+120%2B+students;Qimam+Fellow+%C2%B7+0.4%25+acceptance;Amal+Fellow+%C2%B7+Stanford-supported)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1200&color=C4B5FD&center=true&vCenter=true&width=520&lines=Forward+Deployed+Engineer+%40+Ape+IT+Solutions;CGPA+3.86+%C2%B7+Top-Ranked+CS+%40+PUCIT;Hackathon+Winner+%C2%B7+ACM+UET+%7C+UTS+6.0;Production+AI+platforms+that+actually+ship+%F0%9F%9A%80;Teaching+Assistant+to+120%2B+students;Qimam+Fellow+%C2%B7+0.4%25+acceptance;Amal+Fellow+%C2%B7+Stanford-supported)](https://git.io/typing-svg)
 
 <br/>
 
@@ -32,7 +32,7 @@
 ```python
 class UmarFarooq:
     education  = "PUCIT — CGPA 3.86 / 4.0 (Top Ranked)"
-    role       = "Forward Deployed AI Engineer @ Ape IT Solutions"
+    role       = "Forward Deployed Engineer @ Ape IT Solutions"
     ta         = "Teaching Assistant · 120+ students"
     stack      = ["TypeScript", "Python", "Kotlin", "C#"]
     builds     = ["AI platforms", "microservices",
