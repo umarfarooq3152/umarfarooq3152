@@ -58,6 +58,7 @@ class UmarFarooq:
 | 💻 **PM National Laptop Award** | 🌍 **Amal Fellow** — Stanford-supported |
 | 👨‍🏫 **Teaching Assistant** — 120+ students, 3 courses | 🚀 **Campus Lead** — CCRIPT Labs PUCIT |
 | 🌟 **Qimam Fellow** — 13,000+ applicants, 0.4% acceptance | 🤝 **Campus Ambassador** — GDG ITU & YPDC FCCU |
+| 🎓 **McKinsey.org Forward** — completed Dec 2026 | 🎬 **Media Team** — EMS (Career Fair, Annual Dinner) |
 
 </div>
 
