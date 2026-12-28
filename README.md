@@ -33,7 +33,7 @@
 class UmarFarooq:
     education  = "PUCIT — CGPA 3.86 / 4.0 (Top Ranked)"
     role       = "Forward Deployed Engineer @ Ape IT Solutions"
-    results    = "100+ demos · 10+ clients closed · 15+ onboarded"
+    results    = "100+ demos · 15+ clients closed and onboarded"
     ta         = "Teaching Assistant (Sep 2024 – Jan 2026)"
     stack      = ["TypeScript", "Python", "Kotlin", "C#"]
     builds     = ["AI platforms", "microservices",
