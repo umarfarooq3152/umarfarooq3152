@@ -18,7 +18,7 @@
 
 <div align="center">
 
-### 🌟 Qimam Fellow — selected from 13,000+ applicants (0.4% acceptance)
+### 🌟 Qimam Fellow — selected from 13,000+ applicants (40 fellows)
 **12-day leadership residency · Karachi · Aug 2026**
 
 </div>
@@ -33,7 +33,8 @@
 class UmarFarooq:
     education  = "PUCIT — CGPA 3.86 / 4.0 (Top Ranked)"
     role       = "Forward Deployed Engineer @ Ape IT Solutions"
-    ta         = "Teaching Assistant · 120+ students"
+    results    = "100+ demos · 10+ clients closed · 15+ onboarded"
+    ta         = "Teaching Assistant (Sep 2024 – Jan 2026)"
     stack      = ["TypeScript", "Python", "Kotlin", "C#"]
     builds     = ["AI platforms", "microservices",
                   "Android", "data/ML systems"]
@@ -56,8 +57,8 @@ class UmarFarooq:
 | 🏆 **Winner** — Web Hackathon UTS 6.0, ACM UET | 🥈 **Runner-Up** — UI/UX & AI Web Hackathon |
 | 🎓 **CGPA 3.86 / 4.0** — PUCIT (Top Ranked) | 🏅 **Board Topper** — Gujranwala Board (ICS) |
 | 💻 **PM National Laptop Award** | 🌍 **Amal Fellow** — Stanford-supported |
-| 👨‍🏫 **Teaching Assistant** — 120+ students, 3 courses | 🚀 **Campus Lead** — CCRIPT Labs PUCIT |
-| 🌟 **Qimam Fellow** — 13,000+ applicants, 0.4% acceptance | 🤝 **Campus Ambassador** — GDG ITU & YPDC FCCU |
+| 👨‍🏫 **Teaching Assistant** — 3 courses | 🚀 **Campus Lead** — CCRIPT Labs PUCIT |
+| 🌟 **Qimam Fellow** — one of 40 from 13,000+ applicants | 🤝 **Campus Ambassador** — GDG ITU & YPDC FCCU |
 | 🎓 **McKinsey.org Forward** — completed Dec 2026 | 🎬 **Media Team** — EMS (Career Fair, Annual Dinner) |
 
 </div>
